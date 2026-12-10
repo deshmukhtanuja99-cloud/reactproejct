@@ -1,0 +1,15 @@
+.heading{
+    color: aqua;
+}
+
+.nav{
+    background-color: beige;
+    display: flex;
+    justify-content: space-around;
+}
+.product{
+    background-color: antiquewhite;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 3px  8px gray;
+}
